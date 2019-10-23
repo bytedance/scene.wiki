@@ -17,7 +17,6 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 | `onCreateView()`   | `onCreateView()`     |
 | `onViewCreated()`   | `onViewCreated()`     |
 | `onActivityCreated()`   | `onActivityCreated()`     |
-| `onActivityCreated()`   | `onActivityCreated()`     |
 | `onStart()`   | `onStart()`     |
 | `onResume()`   | `onResume()`     |
 | `onPause()`   | `onPause()`     |
