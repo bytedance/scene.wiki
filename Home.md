@@ -89,6 +89,7 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 
 | Android Design library utility api | Description                   |
 | ------------- | ------------------------------ |
+| `ScenePageAdapter`   | ViewPager adapter     |
 | `GroupSceneUIUtility.setupWithViewPager()`   | Bind Scene to ViewPager     |
 | `GroupSceneUIUtility.setupWithNavigationView()`   | Bind Scene to NavigationView     |
 | `GroupSceneUIUtility.setupWithBottomNavigationView()`   | Bind Scene to BottomNavigationView     |
