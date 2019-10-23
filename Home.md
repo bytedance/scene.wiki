@@ -80,8 +80,8 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 
 | Scene other api | Description                   |
 | ------------- | ------------------------------ |
-| `getNavigationScene()`   | Get NavigationScene instance     |
-| `getParentScene()`   | Get NavigationScene instance or GroupScene instance     |
+| `getNavigationScene()/requireNavigationScene()`   | Get NavigationScene instance     |
+| `getParentScene()/requireParentScene()`   | Get NavigationScene instance or GroupScene instance     |
 | `getScope()`   | Scope can be used to send any Object to children Scene     |
 | `setTheme()/getTheme()`   | Scene can use another different theme resource    |
 
