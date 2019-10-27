@@ -22,4 +22,9 @@
 ```
 Before GroupScene enter onActivityCreated(), all ScenePlaceHolderViews will be replace to target Scene instance
 
-### Argument
+### Arguments
+```kotlin
+val bundle = Bundle()
+val placeHolderView = requireViewById<ScenePlaceHolderView>(R.id.scene)
+placeHolderView.arguments = bundle
+```
