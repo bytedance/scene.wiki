@@ -19,4 +19,6 @@
         android:layout_height="match_parent" />
 </FrameLayout>
 ```
+Before GroupScene enter onActivityCreated(), all ScenePlaceHolderViews will be replace to target Scene instance
+
 ### Argument
