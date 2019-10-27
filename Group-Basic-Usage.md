@@ -14,7 +14,15 @@ remove(scene)
 
 ### Hide
 
+```kotlin
+hide(scene)
+```
+
 ### Show
+
+```kotlin
+show(scene)
+```
 
 ### Replace
 
@@ -23,3 +31,17 @@ find Scene instance via tag
 ```kotlin
 findSceneByTag(tag)
 ```
+
+find tag via Scene instance
+```kotlin
+findTagSceneBy(tag)
+```
+
+check whether Scene is visible
+```kotlin
+isShow(scene)
+```
+
+
+
+
