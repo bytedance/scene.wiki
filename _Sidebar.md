@@ -10,6 +10,7 @@
     * [[Router]]
 * [[GroupScene]]
     * [[Group Basic Usage]]
+    * [[Group Bind Usage (ViewPager, NavigationView)]]
 * [[Navigation Animation]]
     * [[Basic Animation]]
     * [[Shared Elements Animation]]
@@ -24,4 +25,4 @@
     * [[Activity Compatibility]]
 * [[Migrate Guide]]
     * [[Site.login]]
-* [[Benchmark(compare to Activity/Fragment)]]
+* [[Benchmark (compare to Activity/Fragment)]]
