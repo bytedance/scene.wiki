@@ -15,6 +15,7 @@
     <com.bytedance.scene.group.ScenePlaceHolderView
         app:name="com.bytedance.scenedemo.group.EmptyScene"
         app:tag="TAG"
+        android:id="@+id/scene"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 </FrameLayout>
