@@ -29,7 +29,7 @@ The main problems of Navigation Component:
 1. Only have one Lifecycle, Scene' view and Scene destroy together.
 2. NavigationScene responsible for backStack, GroupScene responsible for UI composition.
 2. NavigationScene and GroupScene operation will execute immediately exception for extreme cases (for example, push another Scene in its lifecycle method callback).
-3. Scene framework can disable state restore, then you can push or add a parameterized constructor Scene.
+3. Scene framework can disable state restore, then you can use a parameterized constructor Scene.
 4. Animation will be executed after Scene finished lifecycle, animation api can get two Scene's view.
 
 ## Components to Know
