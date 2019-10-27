@@ -21,6 +21,8 @@
     * [[Site.login]]
 * [[Dialog]]
     * [[Site.login]]
+* Style
+    * [[Theme]]
 * [[Architecture-Patterns]]
     * [[Component-Communication]]
 * [[Activity Compatibility]]
