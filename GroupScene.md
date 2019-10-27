@@ -1,1 +1,3 @@
 ## Lifecycle
+
+## View hierarchy
