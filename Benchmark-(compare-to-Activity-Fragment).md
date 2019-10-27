@@ -67,7 +67,7 @@ Scene version 1.0.0
 | Empty Activity      |       |  |
 | Empty AppCompatActivity      |       | |
 | Empty Fragment      |       | |
-| Empty Scene      |    792 byte   | |
+| Empty Scene      |       | |
 | Empty AppCompatScene      |       | |
 
 
