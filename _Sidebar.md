@@ -1,5 +1,6 @@
 * [[Installation]]
-* [[Basic]]
+* Basic
+    * [[Basic]]
     * [[Lifecycle]]
     * [[Scene-api-comparison]]
 * [[NavigationScene]]
