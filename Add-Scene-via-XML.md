@@ -1,5 +1,7 @@
 ## ScenePlaceHolderView
 
+Add Scene via XML can reduce view hierarchy, ScenePlaceHolderView will be replace by Scene created view.
+
 ### XML
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -20,7 +22,7 @@
         android:layout_height="match_parent" />
 </FrameLayout>
 ```
-Before GroupScene enter onActivityCreated(), all ScenePlaceHolderViews will be replace to target Scene instance
+Before GroupScene enter onActivityCreated(), all ScenePlaceHolderViews will be replace to target Scene's view instance
 
 ### Arguments
 ```kotlin
