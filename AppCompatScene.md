@@ -1,1 +1,1 @@
-AppCompatScene is a template Scene with Toolbar and default WindowInset compatibility implementation.
+AppCompatScene is a template Scene with Toolbar and default WindowInset compatibility implementation, just like Scene version of AppCompatActivity.
