@@ -2,11 +2,27 @@
 
 ### Performance
 
+#### Navigation
 test on Huawei HONOR V20 Android version 9
 
-| Activity startActivity | NavHostFragment navigate | NavigationScene push                   |
-| ------------- | ------------------------------ |------------------------------ |
-| 60ms      |      |15ms 
+| Activity startActivity empty Activity                  |
+| ------------- | 
+|todo      |   
+
+
+| Activity startActivity empty AppCompatActivity                  |
+| ------------- | 
+| 60ms      |   
+
+| NavHostFragment navigate empty Fragment                  |
+| ------------- | 
+| todo      |   
+
+| NavigationScene push empty Scene                  |
+| ------------- | 
+| 15ms      |   
+
+#### UI composition
 
 | Fragment add | GroupScene add                   |
 | ------------- | ------------------------------ |
