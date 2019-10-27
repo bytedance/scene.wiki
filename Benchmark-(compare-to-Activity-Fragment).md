@@ -54,13 +54,12 @@ test on Huawei HONOR V20 Android version 9
 
 Scene version 1.0.0
 
-|   | APK Size                   | 
+| Scene library  | AAR Size                   | 
 | ------------- | ------------------------------ |
-| Scene library      |   278 kb    | 
-| Scene-ui library      |   81 kb    | 
-| Scene-shared-element-animation library      |   120 kb    | 
-| Scene-ktx library      |   31 kb    | 
-| Fragment library      |       | 
+| scene library     |   278 kb    | 
+| scene-ui library      |   81 kb    | 
+| scene-shared-element-animation library      |   120 kb    | 
+| scene-ktx library      |   31 kb    | 
 
 |   | APK Size(debug without proguard)                   | APK Size(release with proguard)                   |
 | ------------- | ------------------------------ |------------------------------ |
