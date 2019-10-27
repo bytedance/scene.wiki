@@ -26,6 +26,11 @@ show(scene)
 
 ### Replace
 
+```kotlin
+val scene = EmptyScene()
+replace(R.id.scene_container, scene, "TAG")
+```
+
 ## Others
 find Scene instance via tag
 ```kotlin
@@ -37,11 +42,19 @@ find tag via Scene instance
 findTagSceneBy(tag)
 ```
 
+check whether Scene is added
+```kotlin
+isAdded(scene)
+```
+
 check whether Scene is visible
 ```kotlin
 isShow(scene)
 ```
-
+get child Scene instance list
+```java
+List<Scene> getSceneList()
+```
 
 
 
