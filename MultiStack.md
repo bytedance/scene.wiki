@@ -1,1 +1,1 @@
-NavigationScene support multiple backStack
+NavigationScene support multiple backStack via add a NavigationScene to GroupScene
