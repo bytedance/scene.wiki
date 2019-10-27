@@ -14,3 +14,5 @@ dependencies {
   implementation 'com.bytedance.scene:scene-ktx:$latest_version'
 }
 ```
+## Changelog
+[[Changelog|https://github.com/bytedance/scene/releases]]
