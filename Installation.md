@@ -14,22 +14,9 @@ dependencies {
   implementation 'com.bytedance.scene:scene-ktx:$latest_version'
 }
 ```
-## Get started
+## Get start
 
-For simple usage, just let your Activity inherit from SceneActivity:
-```kotlin
-class MainActivity : SceneActivity() {
-    override fun getHomeSceneClass(): Class<out Scene> {
-        return MainScene::class.java
-    }
-
-    override fun supportRestore(): Boolean {
-        return false
-    }
-}
-```
-
-Create MainScene file
+Create MainScene file:
 ```kotlin
 class MainScene : AppCompatScene() {
     override fun onCreateContentView(inflater: LayoutInflater, container: ViewGroup, savedInstanceState: Bundle?): View? {
@@ -43,7 +30,18 @@ class MainScene : AppCompatScene() {
     }
 }
 ```
+For simple usage, just let your Activity inherit from SceneActivity:
+```kotlin
+class MainActivity : SceneActivity() {
+    override fun getHomeSceneClass(): Class<out Scene> {
+        return MainScene::class.java
+    }
 
+    override fun supportRestore(): Boolean {
+        return false
+    }
+}
+```
 
 Add MainActivity to Manifest.xml, set <b>android:windowSoftInputMode</b> to adjustNothing
 ```xml
