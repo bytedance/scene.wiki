@@ -11,7 +11,7 @@
     * [[AppCompatScene]]
 * [[GroupScene]]
     * [[Group Basic Usage]]
-    * [[Add Scene by XML]]
+    * [[Add Scene via XML]]
     * [[Group Bind Usage (ViewPager, NavigationView)]]
 * [[Navigation Animation]]
     * [[Basic Animation]]
