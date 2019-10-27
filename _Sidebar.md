@@ -10,6 +10,7 @@
     * [[Router]]
 * [[GroupScene]]
     * [[Group Basic Usage]]
+    * [[Add Scene by XML]]
     * [[Group Bind Usage (ViewPager, NavigationView)]]
 * [[Navigation Animation]]
     * [[Basic Animation]]
