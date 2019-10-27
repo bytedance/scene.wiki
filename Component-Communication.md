@@ -1,1 +1,5 @@
-Component Communication
+## Component Communication
+
+### Scope
+
+### Android ViewModel
