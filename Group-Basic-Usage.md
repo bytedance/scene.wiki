@@ -31,6 +31,16 @@ val scene = EmptyScene()
 replace(R.id.scene_container, scene, "TAG")
 ```
 
+### And and Hide
+
+```kotlin
+val scene = EmptyScene()
+beginTransaction()
+add(R.id.scene_container, scene, "TAG")
+hide(scene)
+commitTransaction()
+```
+
 ## Others
 find Scene instance via tag
 ```kotlin
