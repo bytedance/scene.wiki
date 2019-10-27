@@ -25,6 +25,8 @@ Add Scene via XML can reduce view hierarchy, ScenePlaceHolderView will be replac
 Before GroupScene enter onActivityCreated(), all ScenePlaceHolderViews will be replace to target Scene's view instance
 
 ### Arguments
+Add these codes to GroupScene onViewCreated() method
+
 ```kotlin
 val bundle = Bundle()
 val placeHolderView = requireViewById<ScenePlaceHolderView>(R.id.scene)
