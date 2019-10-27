@@ -52,6 +52,8 @@ test on Huawei HONOR V20 Android version 9
 
 ### APK Size
 
+Scene version 1.0.0
+
 |   | APK Size(debug without proguard)                   | APK Size(release with proguard)                   |
 | ------------- | ------------------------------ |------------------------------ |
 | Empty Activity      |       |  |
