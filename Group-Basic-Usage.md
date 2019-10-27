@@ -1,9 +1,25 @@
-## Add
+## Basic Operation
+### Add
 
-## Remove
+```kotlin
+val scene = EmptyScene()
+add(R.id.scene_container, scene, "TAG")
+```
 
-## Hide
+### Remove
 
-## Show
+```kotlin
+remove(scene)
+```
 
-## Replace
+### Hide
+
+### Show
+
+### Replace
+
+## Others
+find Scene instance via tag
+```kotlin
+findSceneByTag(tag)
+```
