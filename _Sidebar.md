@@ -8,6 +8,7 @@
     * [[Navigation Stack Advanced Usage]]
     * [[MultiStack]]
     * [[Router]]
+    * [[System UI]]
     * [[AppCompatScene]]
 * [[GroupScene]]
     * [[Group Basic Usage]]
@@ -23,7 +24,6 @@
     * [[Site.login]]
 * Style
     * [[Theme]]
-    * [[StatusBar NavigationBar]]
 * [[Architecture-Patterns]]
     * [[Component-Communication]]
 * [[Activity Compatibility]]
