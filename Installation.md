@@ -54,6 +54,7 @@ Add MainActivity to Manifest.xml, set <b>android:windowSoftInputMode</b> to adju
             </intent-filter>
         </activity>
 ```
+Build and run your app.
 
 ## Changelog
 [[Changelog|https://github.com/bytedance/scene/releases]]
