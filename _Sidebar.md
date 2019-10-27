@@ -8,6 +8,7 @@
     * [[Navigation Stack Advanced Usage]]
     * [[MultiStack]]
     * [[Router]]
+    * [[AppCompatScene]]
 * [[GroupScene]]
     * [[Group Basic Usage]]
     * [[Add Scene by XML]]
