@@ -49,11 +49,9 @@ Add MainActivity to Manifest.xml, set <b>android:windowSoftInputMode</b> to adju
 ```xml
 <activity
             android:name=".MainActivity"
-            android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustNothing">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
