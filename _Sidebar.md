@@ -5,6 +5,7 @@
     * [[Scene-api-comparison]]
 * [[NavigationScene]]
     * [[Navigation Basic Usage]]
+    * [[Navigation Stack Advanced Usage]]
     * [[MultiStack]]
     * [[Router]]
 * [[GroupScene]]
