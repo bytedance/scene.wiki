@@ -14,7 +14,7 @@ dependencies {
   implementation 'com.bytedance.scene:scene-ktx:$latest_version'
 }
 ```
-## Get start
+## Getting started
 
 Create MainScene file:
 ```kotlin
