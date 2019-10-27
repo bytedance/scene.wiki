@@ -27,5 +27,5 @@
 * [[Activity Compatibility]]
     * [[SoftInputKeyboard]]
 * [[Migrate Guide]]
-    * [[Site.login]]
+    * [[Bind Scene to Fragment]]
 * [[Benchmark (compare to Activity/Fragment)]]
