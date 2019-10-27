@@ -36,12 +36,12 @@ test on Huawei HONOR V20 Android version 9
 
 ### APK Size
 
-|   | APK Size                   |
-| ------------- | ------------------------------ |
-| Empty Activity      |       |
-| Empty AppCompatActivity      |       |
-| Empty Fragment      |       |
-| Empty Scene      |       |
-| Empty AppCompatScene      |       |
+|   | APK Size(debug without proguard)                   | APK Size(release with proguard)                   |
+| ------------- | ------------------------------ |------------------------------ |
+| Empty Activity      |       |  |
+| Empty AppCompatActivity      |       | |
+| Empty Fragment      |       | |
+| Empty Scene      |       | |
+| Empty AppCompatScene      |       | |
 
 
