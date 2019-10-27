@@ -14,6 +14,16 @@ startActivityForResult(Intent,Int,Callback)
 ```kotlin
 requestPermissions()
 ```
+### Activity open a Scene
+
+### Activity open a Scene for result
+
+### Scene listen Activity configuration change
+
+
+
+
+
 
 
 
