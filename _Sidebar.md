@@ -23,10 +23,11 @@
     * [[Site.login]]
 * Style
     * [[Theme]]
+    * [[StatusBar NavigationBar]]
 * [[Architecture-Patterns]]
     * [[Component-Communication]]
 * [[Activity Compatibility]]
-    * [[Activity Compatibility]]
+    * [[SoftInputKeyboard]]
 * [[Migrate Guide]]
     * [[Site.login]]
 * [[Benchmark (compare to Activity/Fragment)]]
