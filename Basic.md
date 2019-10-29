@@ -47,3 +47,4 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 ## NavigationScene
 
 ## GroupScene
+<img src="http://p3.pstatp.com/origin/2dd450002cbd848281018" width="400">
