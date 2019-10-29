@@ -42,6 +42,7 @@ __NavigationScene__ | The NavigationScene implements navigation and backStack ha
 __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene as child.
 
 ## Scene
+<img src="http://p3.pstatp.com/origin/2dd480002cd0b8584730a" width="400">
 
 ## NavigationScene
 
