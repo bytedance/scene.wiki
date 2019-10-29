@@ -32,3 +32,6 @@ val bundle = Bundle()
 val placeHolderView = requireViewById<ScenePlaceHolderView>(R.id.scene)
 placeHolderView.arguments = bundle
 ```
+
+### Proguard
+
