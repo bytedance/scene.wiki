@@ -2,6 +2,8 @@
 
 ### XML android:theme
 
+deprecated, you should not use this method to modify your Scene style.
+
 ### Scene.setTheme
 
 Every Scene can have its different theme resource
