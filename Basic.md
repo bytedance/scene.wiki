@@ -19,13 +19,14 @@ The main problems of Fragment:
 3. Fragment has two lifecycles, View lifecycle and Fragment instance lifecycle.
 4. Fragment show/hide method only modify view visibility, none lifecycle method is invoked. 
 5. The support of animation is poor, Z-axis order cannot be guaranteed when switching.
-6. Navigation management is weak, there is no advanced stack management except for basic push and pop.
-7. The lifecycle of Fragment in native Fragment and Support-v4 packages is not exactly the same.
-8. View.OnClickListener onClick callback getActivity() == null when Fragment is destroyed.
+6. The lifecycle of Fragment in native Fragment and Support-v4 packages is not exactly the same.
+7. View.OnClickListener onClick callback getActivity() == null when Fragment is destroyed.
 
 The main problems of Navigation Component:
 
-1. 
+1. There is no method can be used to modify Fragment theme.
+2. Navigation management is weak, there is no advanced stack management except for basic open/close singleTop singleTask.
+3. Rely Android Studio to define navigation graph.
 
 ## How Scene solve above problems
 1. Only have one Lifecycle, Scene' view and Scene destroy together.
