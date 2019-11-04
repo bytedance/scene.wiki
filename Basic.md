@@ -18,9 +18,10 @@ The main problems of Fragment:
 2. The add/remove/hide/show operation is not executed immediately. With nest Fragments even if you use commitNow(), the status update of the sub Fragments cannot be guaranteed.
 3. Fragment has two lifecycles, View lifecycle and Fragment instance lifecycle.
 4. Fragment show/hide method only modify view visibility, none lifecycle method is invoked. 
-5. The support of animation is poor, Z-axis order cannot be guaranteed when switching
-6. Navigation management is weak, there is no advanced stack management except for basic push and pop
-7. The lifecycle of Fragment in native Fragment and Support-v4 packages is not exactly the same
+5. The support of animation is poor, Z-axis order cannot be guaranteed when switching.
+6. Navigation management is weak, there is no advanced stack management except for basic push and pop.
+7. The lifecycle of Fragment in native Fragment and Support-v4 packages is not exactly the same.
+8. View.OnClickListener onClick callback getActivity() == null when Fragment is destroyed.
 
 The main problems of Navigation Component:
 
