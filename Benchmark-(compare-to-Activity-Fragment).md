@@ -52,11 +52,11 @@ test on Huawei HONOR V20 Android version 9
 
 ### APK Size
 
-[[Scene version 1.0.0|https://jcenter.bintray.com/com/bytedance/scene/]]
+[[Scene version 1.0.1|https://jcenter.bintray.com/com/bytedance/scene/]]
 
 | Scene library  | AAR Size                   | 
 | ------------- | ------------------------------ |
-| scene library     |   278 kb    | 
+| scene library     |   291 kb    | 
 | scene-ui library      |   81 kb    | 
 | scene-shared-element-animation library      |   120 kb    | 
 | scene-ktx library      |   31 kb    | 
