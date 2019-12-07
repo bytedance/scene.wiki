@@ -57,7 +57,7 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 Scene created View's Context is a ContextWrapper, not Activity.
 You can fix this by override onGetLayoutInflater(), then Scene.setTheme will not working.
 
-```kotlin
+```java
 abstract class ActivityContextGroupScene extends UserVisibleHintGroupScene {
     @Override
     protected final LayoutInflater onGetLayoutInflater() {
