@@ -55,25 +55,6 @@ __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene a
 ## GroupScene
 <img src="http://p3.pstatp.com/origin/2dd450002cbd848281018" width="400">
 
-## Need attention
-Scene created View's Context is a ContextWrapper, not Activity.
-You can fix this by override onGetLayoutInflater(), then Scene.setTheme will not working.
-
-```java
-abstract class ActivityContextGroupScene extends UserVisibleHintGroupScene {
-    @Override
-    protected final LayoutInflater onGetLayoutInflater() {
-        return requireActivity().getLayoutInflater();
-    }
-}
-
-abstract class ActivityContextScene extends Scene {
-    @Override
-    protected final LayoutInflater onGetLayoutInflater() {
-        return requireActivity().getLayoutInflater();
-    }
-}
-```
 
 
 
