@@ -1,4 +1,5 @@
 * [[Installation]]
+* [[Background]]
 * Basic
     * [[Basic]]
     * [[Lifecycle]]
