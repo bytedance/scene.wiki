@@ -1,30 +1,5 @@
 ## Scene api comparison
 
-### Lifecycle
-
-| Fragment lifecycle | Scene lifecycle                   |
-| ------------- | ------------------------------ |
-| `onAttach()`      | <s>`onAttach() deprecated`</s>      |
-| `onCreate()`   | <s>`onCreate() deprecated`</s>     |
-| `onCreateView()`   | `onCreateView()`     |
-| `onViewCreated()`   | `onViewCreated()`     |
-| `onActivityCreated()`   | `onActivityCreated()`     |
-| `onStart()`   | `onStart()`     |
-| `onResume()`   | `onResume()`     |
-| `onPause()`   | `onPause()`     |
-| `onStop()`   | `onStop()`     |
-| `onDestroyView()`   | `onDestroyView()`     |
-| `onDestroy()`   | <s>`onDestroy() deprecated`</s>     |
-| `onDetach()`   | <s>`onDetach() deprecated`</s>     |
-| `onSaveInstanceState()`   | `onSaveInstanceState()`     |
-| `onViewStateRestored()`   | `onViewStateRestored()`     |
-
-| Fragment lifecycle | GroupScene lifecycle      | Description                   |
-| ------------- | ------------------------------ |------------------------------ |
-|    | `onPostActivityCreated()`     | all Children Scenes finish onActivityCreated() onPostActivityCreated() |
-|    | `onPostStart()`     | all Children Scenes finish onStart() onPostStart() |
-|    | `onPostResume()`     | all Children Scenes finish onResume() onPostResume() |
-
 ### Common api
 
 | Fragment api | Scene api                   |
