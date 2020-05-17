@@ -1,4 +1,4 @@
-##Usage
+## Dependency
 
 gradle.properties add
 ```
@@ -42,3 +42,29 @@ android {
         }
     }
 ```
+
+## Usage
+Configuration
+```java
+@SceneUrl({"/test1", "app:///test2", "/test3/target"})
+public class LibraryScene extends Scene
+```
+Open
+```java
+       SceneRouter sceneRouter = SceneRouters.of(YourScene.this);
+        sceneRouter.url(targetUrl).argument("argKey", "argValue").open(new OpenCallback() {
+            @Override
+            public void onSuccess() {
+
+            }
+
+            @Override
+            public void onFail(@Nullable Exception exception) {
+                if (exception instanceof SceneNotFoundException) {
+
+                }
+            }
+        });
+```
+## Samples
+https://github.com/bytedance/scene/tree/scene_router_samples
