@@ -21,6 +21,7 @@
     * [[Shared Elements Animation]]
     * [[Swipe to back]]
 * [[Dialog]]
+* [[Router]]
 * Style
     * [[Theme]]
 * [[State Save]]
