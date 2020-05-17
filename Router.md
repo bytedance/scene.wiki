@@ -47,8 +47,13 @@ android {
 Configuration
 ```java
 @SceneUrl({"/test1", "app:///test2", "/test3/target"})
-public class LibraryScene extends Scene
+public class LibrarySceneJava extends Scene
 ```
+```kotlin
+@SceneUrl("/test1", "/test2", "/test3")
+class LibraryDetailSceneKotlin : Scene() {
+```
+
 Open
 ```java
        SceneRouter sceneRouter = SceneRouters.of(YourScene.this);
