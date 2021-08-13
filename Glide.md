@@ -2,16 +2,17 @@ Glide default only support use Activity or Fragment to create Glide.with, so we 
 
 ```kotlin
 import androidx.annotation.MainThread
-import androidx.collection.ArrayMap
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.OnLifecycleEvent
+import androidx.lifecycle.ViewModel
 import com.bumptech.glide.Glide
 import com.bumptech.glide.RequestManager
 import com.bumptech.glide.manager.LifecycleListener
 import com.bumptech.glide.manager.RequestManagerTreeNode
 import com.bumptech.glide.util.Util
 import com.bytedance.scene.Scene
+import com.bytedance.scene.SceneViewModelProviders
 import com.bytedance.scene.utlity.ThreadUtility
 import java.util.*
 
@@ -21,22 +22,25 @@ fun Scene.requireGlide(): RequestManager {
     return createRequestManager(this)
 }
 
-private val lifecycleMap = ArrayMap<Scene, RequestManager>()
+internal class GlideViewModel : ViewModel() {
+    var requestManager: RequestManager? = null
+}
 
-internal fun createRequestManager(scene: Scene): RequestManager {
+private fun createRequestManager(scene: Scene): RequestManager {
     if (scene.lifecycle.currentState == Lifecycle.State.DESTROYED) {
         throw IllegalStateException("Scene is already destroyed.")
     }
 
-    if (lifecycleMap[scene] == null) {
+    val vm = SceneViewModelProviders.of(scene).get(GlideViewModel::class.java)
+    if (vm.requestManager == null) {
         val appContext = scene.requireApplicationContext()
-        lifecycleMap[scene] = RequestManager(
+        vm.requestManager = RequestManager(
                 Glide.get(appContext),
                 SceneGlideLifecycle(scene.lifecycle),
                 SceneRequestManagerTreeNode(), appContext
         )
     }
-    return lifecycleMap[scene]!!
+    return vm.requestManager!!
 }
 
 private class SceneRequestManagerTreeNode : RequestManagerTreeNode {
@@ -76,8 +80,6 @@ private class SceneGlideLifecycle(private val lifecycle: Lifecycle) : com.bumpte
             for (listener in listeners) {
                 listener.onDestroy()
             }
-
-            lifecycleMap.remove(owner)
             glideLifecycleListeners.clear()
             lifecycle.removeObserver(this)
         }
