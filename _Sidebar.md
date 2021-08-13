@@ -31,4 +31,5 @@
     * [[SoftInputKeyboard]]
 * [[Migrate Guide]]
     * [[Bind Scene to Fragment]]
+    * [[Glide]]
 * [[Benchmark (compare to Activity/Fragment)]]
