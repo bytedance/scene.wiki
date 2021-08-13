@@ -1,8 +1,6 @@
 Create SceneGlide
 
 ```kotlin
-package com.bytedance.scenedemo.glide
-
 import androidx.annotation.MainThread
 import androidx.collection.ArrayMap
 import androidx.lifecycle.Lifecycle
@@ -14,6 +12,7 @@ import com.bumptech.glide.manager.LifecycleListener
 import com.bumptech.glide.manager.RequestManagerTreeNode
 import com.bumptech.glide.util.Util
 import com.bytedance.scene.Scene
+import com.bytedance.scene.utlity.ThreadUtility
 import java.util.*
 
 class SceneGlide {
@@ -22,7 +21,7 @@ class SceneGlide {
 
         @MainThread
         fun with(scene: Scene): RequestManager {
-            Util.assertMainThread()
+            ThreadUtility.checkUIThread()
 
             if (scene.lifecycle.currentState == Lifecycle.State.DESTROYED) {
                 throw IllegalStateException("Scene is already destroyed.")
