@@ -15,6 +15,10 @@ import com.bytedance.scene.Scene
 import com.bytedance.scene.utlity.ThreadUtility
 import java.util.*
 
+fun Scene.requireGlide(): RequestManager {
+    return SceneGlide.with(this)
+}
+
 class SceneGlide {
     companion object {
         private val lifecycleMap = ArrayMap<Scene, RequestManager>()
@@ -113,7 +117,7 @@ class GlideScene : Scene() {
 
     override fun onActivityCreated(savedInstanceState: Bundle?) {
         super.onActivityCreated(savedInstanceState)
-        SceneGlide.with(this)
+        requireGlide()
                 .load("https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/1920px-Wikipedia-logo-v2.svg.png")
                 .into(imageView)
     }
