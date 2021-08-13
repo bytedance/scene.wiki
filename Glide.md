@@ -98,7 +98,7 @@ private class SceneGlideLifecycle(private val lifecycle: Lifecycle) : com.bumpte
 }
 ```
 
-Use requireGlide().with
+Use requireGlide().load
 
 ```kotlin
 class GlideScene : Scene() {
