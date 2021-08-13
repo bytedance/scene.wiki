@@ -15,90 +15,85 @@ import com.bytedance.scene.Scene
 import com.bytedance.scene.utlity.ThreadUtility
 import java.util.*
 
+@MainThread
 fun Scene.requireGlide(): RequestManager {
-    return SceneGlide.with(this)
+    ThreadUtility.checkUIThread()
+    return createRequestManager(this)
 }
 
-class SceneGlide {
-    companion object {
-        private val lifecycleMap = ArrayMap<Scene, RequestManager>()
+private val lifecycleMap = ArrayMap<Scene, RequestManager>()
 
-        @MainThread
-        fun with(scene: Scene): RequestManager {
-            ThreadUtility.checkUIThread()
+internal fun createRequestManager(scene: Scene): RequestManager {
+    if (scene.lifecycle.currentState == Lifecycle.State.DESTROYED) {
+        throw IllegalStateException("Scene is already destroyed.")
+    }
 
-            if (scene.lifecycle.currentState == Lifecycle.State.DESTROYED) {
-                throw IllegalStateException("Scene is already destroyed.")
+    if (lifecycleMap[scene] == null) {
+        val appContext = scene.requireApplicationContext()
+        lifecycleMap[scene] = RequestManager(
+                Glide.get(appContext),
+                SceneGlideLifecycle(scene.lifecycle),
+                SceneRequestManagerTreeNode(), appContext
+        )
+    }
+    return lifecycleMap[scene]!!
+}
+
+private class SceneRequestManagerTreeNode : RequestManagerTreeNode {
+    override fun getDescendants(): Set<RequestManager> {
+        return emptySet()
+    }
+}
+
+private class SceneGlideLifecycle(private val lifecycle: Lifecycle) : com.bumptech.glide.manager.Lifecycle {
+    private val glideLifecycleListeners = Collections.newSetFromMap(WeakHashMap<LifecycleListener, Boolean>())
+    private val lifecycleObserver = LifecycleAdapter()
+
+    init {
+        lifecycle.addObserver(lifecycleObserver)
+    }
+
+    inner class LifecycleAdapter : androidx.lifecycle.LifecycleObserver {
+        @OnLifecycleEvent(Lifecycle.Event.ON_START)
+        fun onStart(owner: LifecycleOwner) {
+            val listeners = Util.getSnapshot(glideLifecycleListeners)
+            for (listener in listeners) {
+                listener.onStart()
+            }
+        }
+
+        @OnLifecycleEvent(Lifecycle.Event.ON_STOP)
+        fun onStop(owner: LifecycleOwner) {
+            val listeners = Util.getSnapshot(glideLifecycleListeners)
+            for (listener in listeners) {
+                listener.onStop()
+            }
+        }
+
+        @OnLifecycleEvent(Lifecycle.Event.ON_DESTROY)
+        fun onDestroy(owner: LifecycleOwner) {
+            val listeners = Util.getSnapshot(glideLifecycleListeners)
+            for (listener in listeners) {
+                listener.onDestroy()
             }
 
-            if (lifecycleMap[scene] == null) {
-                val appContext = scene.requireApplicationContext()
-                lifecycleMap[scene] = RequestManager(
-                        Glide.get(appContext),
-                        SceneGlideLifecycle(scene.lifecycle),
-                        SceneRequestManagerTreeNode(), appContext
-                )
-            }
-            return lifecycleMap[scene]!!
+            lifecycleMap.remove(owner)
+            glideLifecycleListeners.clear()
+            lifecycle.removeObserver(this)
         }
     }
 
-    private class SceneRequestManagerTreeNode : RequestManagerTreeNode {
-        override fun getDescendants(): Set<RequestManager> {
-            return emptySet()
+    override fun addListener(listener: LifecycleListener) {
+        glideLifecycleListeners.add(listener)
+        when (lifecycle.currentState) {
+            Lifecycle.State.STARTED -> listener.onStart()
+            Lifecycle.State.DESTROYED -> listener.onDestroy()
+            else -> listener.onStop()
         }
     }
 
-    private class SceneGlideLifecycle(private val lifecycle: Lifecycle) : com.bumptech.glide.manager.Lifecycle {
-        private val glideLifecycleListeners = Collections.newSetFromMap(WeakHashMap<LifecycleListener, Boolean>())
-        private val lifecycleObserver = LifecycleAdapter()
-
-        init {
-            lifecycle.addObserver(lifecycleObserver)
-        }
-
-        inner class LifecycleAdapter : androidx.lifecycle.LifecycleObserver {
-            @OnLifecycleEvent(Lifecycle.Event.ON_START)
-            fun onStart(owner: LifecycleOwner) {
-                val listeners = Util.getSnapshot(glideLifecycleListeners)
-                for (listener in listeners) {
-                    listener.onStart()
-                }
-            }
-
-            @OnLifecycleEvent(Lifecycle.Event.ON_STOP)
-            fun onStop(owner: LifecycleOwner) {
-                val listeners = Util.getSnapshot(glideLifecycleListeners)
-                for (listener in listeners) {
-                    listener.onStop()
-                }
-            }
-
-            @OnLifecycleEvent(Lifecycle.Event.ON_DESTROY)
-            fun onDestroy(owner: LifecycleOwner) {
-                val listeners = Util.getSnapshot(glideLifecycleListeners)
-                for (listener in listeners) {
-                    listener.onDestroy()
-                }
-
-                lifecycleMap.remove(owner)
-                glideLifecycleListeners.clear()
-                lifecycle.removeObserver(this)
-            }
-        }
-
-        override fun addListener(listener: LifecycleListener) {
-            glideLifecycleListeners.add(listener)
-            when (lifecycle.currentState) {
-                Lifecycle.State.STARTED -> listener.onStart()
-                Lifecycle.State.DESTROYED -> listener.onDestroy()
-                else -> listener.onStop()
-            }
-        }
-
-        override fun removeListener(listener: LifecycleListener) {
-            glideLifecycleListeners.remove(listener)
-        }
+    override fun removeListener(listener: LifecycleListener) {
+        glideLifecycleListeners.remove(listener)
     }
 }
 ```
