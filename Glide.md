@@ -47,8 +47,13 @@ class SceneGlide {
 
     private class SceneGlideLifecycle(private val lifecycle: Lifecycle) : com.bumptech.glide.manager.Lifecycle {
         private val glideLifecycleListeners = Collections.newSetFromMap(WeakHashMap<LifecycleListener, Boolean>())
+        private val lifecycleObserver = LifecycleAdapter()
 
-        private val lifecycleObserver = object : androidx.lifecycle.LifecycleObserver {
+        init {
+            lifecycle.addObserver(lifecycleObserver)
+        }
+
+        inner class LifecycleAdapter : androidx.lifecycle.LifecycleObserver {
             @OnLifecycleEvent(Lifecycle.Event.ON_START)
             fun onStart(owner: LifecycleOwner) {
                 val listeners = Util.getSnapshot(glideLifecycleListeners)
@@ -76,10 +81,6 @@ class SceneGlide {
                 glideLifecycleListeners.clear()
                 lifecycle.removeObserver(this)
             }
-        }
-
-        init {
-            lifecycle.addObserver(lifecycleObserver)
         }
 
         override fun addListener(listener: LifecycleListener) {
