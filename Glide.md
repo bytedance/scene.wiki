@@ -1,4 +1,4 @@
-Create SceneGlide
+Glide default only support use Activity or Fragment to create Glide.with, so we have to create SceneGlide instead
 
 ```kotlin
 import androidx.annotation.MainThread
