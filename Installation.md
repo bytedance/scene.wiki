@@ -5,13 +5,21 @@
 To include Scene in your project, add the following dependencies to your app's build.gradle file:
 
 ```gradle
-dependencies {
-  implementation 'com.bytedance.scene:scene:$latest_version'
-  implementation 'com.bytedance.scene:scene-ui:$latest_version'
-  implementation 'com.bytedance.scene:scene-shared-element-animation:$latest_version'
+allprojects {
+	repositories {
+		...
+		maven { url 'https://jitpack.io' }
+	}
+}
+```
 
-  // Kotlin
-  implementation 'com.bytedance.scene:scene-ktx:$latest_version'
+```gradle
+dependencies {
+    implementation 'com.github.bytedance.scene:scene:$latest_version'
+    implementation 'com.github.bytedance.scene:scene_ui:$latest_version'
+    implementation 'com.github.bytedance.scene:scene_navigation:$latest_version'
+    implementation 'com.github.bytedance.scene:scene_shared_element_animation:$latest_version'
+    implementation 'com.github.bytedance.scene:scene_ktx:$latest_version'
 }
 ```
 ## Getting started
