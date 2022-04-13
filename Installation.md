@@ -1,5 +1,5 @@
 ## Latest Scene version
-![Maven metadata URL](https://img.shields.io/maven-metadata/v?color=green&label=version&metadataUrl=http%3A%2F%2Fjcenter.bintray.com%2Fcom%2Fbytedance%2Fscene%2Fscene%2Fmaven-metadata.xml)
+[![](https://jitpack.io/v/bytedance/scene.svg)](https://jitpack.io/#bytedance/scene)
 
 ## Set up your environment
 To include Scene in your project, add the following dependencies to your app's build.gradle file:
