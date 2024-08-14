@@ -45,7 +45,7 @@ import com.bytedance.scene.Scene
 import com.bytedance.scene.SceneParent
 import com.bytedance.scene.interfaces.ActivityCompatibleBehavior
 
-abstract class FragmentScene : Scene(), SceneParent, ActivityCompatibleBehavior {
+abstract class FragmentScene : Scene(), ActivityCompatibleBehavior {
 
     abstract val fragmentClass: Class<in Fragment>
 
@@ -306,3 +306,22 @@ abstract class FragmentScene : Scene(), SceneParent, ActivityCompatibleBehavior 
 ```
 
 ### Usage
+
+
+```kotlin
+class YourFragment : Fragment() {
+    override fun onCreateView(
+        inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?
+    ): View {
+        return View(requireContext())
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        super.onActivityCreated(savedInstanceState)
+    }
+}
+
+class YourFragmentScene : FragmentScene() {
+    override val fragmentClass = YourFragment::class.java
+}
+```
