@@ -27,6 +27,7 @@
     * [[Theme]]
 * [[State Save]]
 * [[Architecture-Patterns]]
+    * [[Jetpack MVVM]]
     * [[Component-Communication]]
 * [[Activity Compatibility]]
     * [[SoftInputKeyboard]]
