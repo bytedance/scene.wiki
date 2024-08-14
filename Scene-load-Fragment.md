@@ -1,3 +1,6 @@
+Scene can load Fragment just like FragmentActivity
+
+
 ### FragmentScene
 
 ```kotlin
