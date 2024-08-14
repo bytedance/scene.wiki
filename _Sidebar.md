@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Background]]
 * [[Installation]]
 * Basic
