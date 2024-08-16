@@ -17,7 +17,7 @@
     * [[Add Scene via XML]]
     * [[Group Bind Usage (ViewPager, NavigationView)]]
     * [[GroupScene Animation]]
-* [[Navigation Animation]]
+* Navigation Animation
     * [[Basic Animation]]
     * [[Shared Elements Animation]]
     * [[Swipe to back]]
