@@ -31,7 +31,7 @@
     * [[Component-Communication]]
 * [[Activity Compatibility]]
     * [[SoftInputKeyboard]]
-* [[Migrate Guide]]
+* Migrate Guide
     * [[Bind Scene to Fragment]]
     * [[Scene load Fragment]]
     * [[Compose]]
