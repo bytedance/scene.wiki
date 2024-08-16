@@ -34,5 +34,6 @@
 * [[Migrate Guide]]
     * [[Bind Scene to Fragment]]
     * [[Scene load Fragment]]
+    * [[Compose]]
 * [[Benchmark (compare to Activity/Fragment)]]
-* [[Compose]]
+
