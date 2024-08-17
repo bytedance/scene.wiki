@@ -1,4 +1,4 @@
-Scene can load Fragment just like FragmentActivity
+Scene can load Fragment just like FragmentActivity, this Scene will not create its own view but use Fragment's view directly instead
 
 
 ### FragmentScene
