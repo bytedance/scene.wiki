@@ -5,6 +5,7 @@
 __Scene__ | The Scene is the View wrapper with lifecycle management.
 __NavigationScene__ | The NavigationScene implements navigation and backStack handling for Scene.
 __GroupScene__ | The GroupScene can add other Scene/NavigationScene/GroupScene as child.
+__FragmentScene__ | The special Scene can manage Fragment.
 
 <img src="http://p3.pstatp.com/origin/2e959000968be0bf6e430" width="400">
 
